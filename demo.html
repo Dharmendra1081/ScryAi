@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>slider</title>
+    <script src="http://code.jquery.com/jquery-1.9.1.js"></script>
+
+</head>
+<style>
+    .navbar ul{display: flex;justify-content: center; gap: 30px; list-style-type: none;}
+    .navbar > ul > li > a{text-decoration: none;}
+    .navbar > ul > li > a:hover{background-color: #fff;color: black;}
+    .navbar > ul > li > ul{display: block;}
+</style>
+<body>
+    <div class="navbar">
+        <ul class="main">
+            <li class="parent_main"><a href="#">Recent</a>
+                <ul class="recent">
+                    <li><a href="#">Item 1</a></li>
+                    <li><a href="#">Item 2</a></li>
+                    <li><a href="#">Item 3</a></li>
+                    <li><a href="#">Item 4</a></li>
+                    <li><a href="#">Item 5</a></li>
+                </ul>
+            
+            </li>
+
+            <li class="pending_main"><a href="#">Pending</a>
+                <ul class="pending">
+                    <li><a href="#">Item 1</a></li>
+                    <li><a href="#">Item 2</a></li>
+                    <li><a href="#">Item 3</a></li>
+                    <li><a href="#">Item 4</a></li>
+                    <li><a href="#">Item 5</a></li>
+                </ul>
+            
+            </li>
+           
+            <li class="completed_main"><a href="#">Completed</a>
+                <ul class="completed">
+                    <li><a href="#">Item 1</a></li>
+                    <li><a href="#">Item 2</a></li>
+                    <li><a href="#">Item 3</a></li>
+                    <li><a href="#">Item 4</a></li>
+                    <li><a href="#">Item 5</a></li>
+                </ul>
+            
+            </li>
+        </ul>
+    </div>
+
+
+    <script>
+        $('.navbar > ul.main > li.parent_main >ul.recent').hide()
+        $('.navbar > ul.main > li.parent_main >a').click(function(){
+            $('.navbar > ul.main > li.parent_main > ul.recent').slideToggle()
+
+            return false
+        })
+
+        $('.navbar > ul.main > li.pending_main >ul.pending').hide()
+        $('.navbar > ul.main > li.pending_main >a').click(function(){
+            $('.navbar > ul.main > li.pending_main > ul.pending').slideToggle()
+            return false
+        })
+
+        $('.navbar > ul.main > li.completed_main >ul.completed').hide()
+        $('.navbar > ul.main > li.completed_main >a').click(function(){
+            $('.navbar > ul.main > li.completed_main > ul.completed').slideToggle()
+            return false
+        })
+
+    </script>
+</body>
+</html>
